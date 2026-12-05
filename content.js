@@ -5,7 +5,7 @@
 const CONTEUDO = {
   /* Música que toca de fundo. Ponha o arquivo na pasta "audio" (ex.: "audio/musica.mp3")
      e escreva o caminho em src. Use um arquivo seu. Deixe src vazio para ficar sem som. */
-  audio: {src:"./musica.mp3", titulo:"Me Chamando de Paixão", artista:"Jorge Ben Jor", tocarAoEntrar:true},
+  audio: {src:"/musica.mp3", titulo:"Me Chamando de Paixão", artista:"Jorge Ben Jor", tocarAoEntrar:true},
   promessas: [
     {titulo:"Uma promessa em meio ao silêncio", contexto:"Prometemos não nos abandonarmos", lembranca:"No último dia em Recife, enquanto estávamos deitados na cama, aproveitando nossos últimos momentos juntinhos antes da minha partida.", reflexao:"Guardo essa promessa com muito carinho porque, naquele instante, suas palavras me trouxeram uma sensação de acolhimento que jamais vou esquecer. Foi uma das lembranças mais bonitas que construímos juntos."},
     {titulo:"Um futuro ao seu lado", contexto:"Eu te prometo que ainda vou me casar com você", lembranca:"Durante uma das nossas conversas sobre o futuro e sobre a vida que imaginávamos construir juntos.", reflexao:"Guardo essa promessa porque, naquele momento, eu realmente conseguia imaginar uma vida inteira ao seu lado. Era a minha maneira de dizer que, entre tantos planos, você estava nos meus mais bonitos."}
