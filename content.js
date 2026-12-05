@@ -5,7 +5,7 @@
 const CONTEUDO = {
   /* Música que toca de fundo. Ponha o arquivo na pasta "audio" (ex.: "audio/musica.mp3")
      e escreva o caminho em src. Use um arquivo seu. Deixe src vazio para ficar sem som. */
-  audio: {src:"audio/musica.mp3", titulo:"Me Chamando de Paixão", artista:"Jorge Ben Jor", tocarAoEntrar:true},
+  audio: {src:"./musica.mp3", titulo:"Me Chamando de Paixão", artista:"Jorge Ben Jor", tocarAoEntrar:true},
   promessas: [
     {titulo:"Uma promessa em meio ao silêncio", contexto:"Prometemos não nos abandonarmos", lembranca:"No último dia em Recife, enquanto estávamos deitados na cama, aproveitando nossos últimos momentos juntinhos antes da minha partida.", reflexao:"Guardo essa promessa com muito carinho porque, naquele instante, suas palavras me trouxeram uma sensação de acolhimento que jamais vou esquecer. Foi uma das lembranças mais bonitas que construímos juntos."},
     {titulo:"Um futuro ao seu lado", contexto:"Eu te prometo que ainda vou me casar com você", lembranca:"Durante uma das nossas conversas sobre o futuro e sobre a vida que imaginávamos construir juntos.", reflexao:"Guardo essa promessa porque, naquele momento, eu realmente conseguia imaginar uma vida inteira ao seu lado. Era a minha maneira de dizer que, entre tantos planos, você estava nos meus mais bonitos."}
@@ -16,9 +16,9 @@ const CONTEUDO = {
     {nome:"Monalisa", artista:"Jorge Vecillo", descricao:"Me fascina Deusa com ar de menina", historia:"essa não sai da minha cabeça depois que você me dedicou", link:"https://open.spotify.com/intl-pt/track/35lcN4HxxsiwIq6ILSKVSh?si=2e4e11d4d8f748e5"}
   ],
   fotos: [
-    {src:"fotos/foto1.jpeg", legenda:"Saruê só queria tirar sua sonequinha em paz, mas parece que alguém tinha outros planos"},
-    {src:"fotos/foto2.jpeg", legenda:"Depois desse beijo, acho que nem preciso explicar por que eu queria tanto ter você sempre por perto."},
-    {src:"fotos/foto3.jpeg", legenda:"Uma das minhas fotos favoritas. Não sei se gosto mais da foto ou do jeito que você aparece olhando pra mim."}
+    {src:"./foto1.jpeg", legenda:"Saruê só queria tirar sua sonequinha em paz, mas parece que alguém tinha outros planos"},
+    {src:"./foto2.jpeg", legenda:"Depois desse beijo, acho que nem preciso explicar por que eu queria tanto ter você sempre por perto."},
+    {src:"./foto3.jpeg", legenda:"Uma das minhas fotos favoritas. Não sei se gosto mais da foto ou do jeito que você aparece olhando pra mim."}
   ],
   pequenas: [
     "Eu poderia passar horas falando sobre seus detalhes, mas acho que nunca conseguiria explicar o quanto é bonito gostar de você. Até nas coisas mais simples, você sempre encontra um jeito de ser especial pra mim.",
