@@ -31,7 +31,7 @@ const CONTEUDO = {
   cartas: [
     {titulo:"Recife", data:"22/09/2026", texto:`Chelly,
 
-Às vezes eu paro pra lembrar da nossa viagem e fico pensando em como é engraçado que alguns dias possam significar tanto pra gente.
+Às vezes eu paro pra lembrar da viagem e fico pensando em como é engraçado que alguns dias possam significar tanto pra gente.
 
 Eu passei tanto tempo imaginando como seria te encontrar, como seria finalmente poder olhar nos teus olhos sem uma tela entre a gente, poder segurar tua mão, te abraçar sem precisar calcular quantos quilômetros nos separavam depois daquele abraço. E quando finalmente aconteceu, foi ainda mais bonito do que eu tinha imaginado.
 
